@@ -7,17 +7,23 @@ The `Research`-sheet is the one you will be doing the bulk of your work in. The 
 The following will list all the columns and functionality on the `Research`-sheet and how to use them.
 
 ## Group
-* **Function:** This is a column you should feel free to merge cells in and color however you want. It allows to visually group technologies together. This does not influence or change anything beyond this sheet. The column exists purely to allow you to keep a better overview over your data.
+* **Usage:** This is a column you should feel free to merge cells in and color however you want. It allows to visually group technologies together. This does not influence or change anything beyond this sheet. The column exists purely to allow you to keep a better overview over your data.
 
 ## Tree, Branch, Step
-* **Function:** The content of these columns are used to generate the technology item ID in the following column. It is recommended to use an unique identifier for the `Tree`-column, which stays the same for every item in your mod. This will allow you to easily tell your technologies apart from those in another mod, should another be installed. It is recommended to use the `Branch`-column to define sets of technologies which are connected - for example grouping all technologies involving unlocking forms of locomotion into one set, which then have to be unlocked one by one. The `Step`-column contains the numeric step within the branch. As an example, the step in the locomotion branch 0 would be unlocking wheels, while unlocking atmospheric thrusters, as a "higher" technology, would be step 2 and require the wheel technology (step 0) to have been researched beforehand.
+* **Usage:** The content of these columns are used to generate the technology item ID in the following column. It is recommended to use an unique identifier for the `Tree`-column, which stays the same for every item in your mod. This will allow you to easily tell your technologies apart from those in another mod, should another be installed. It is recommended to use the `Branch`-column to define sets of technologies which are connected - for example grouping all technologies involving unlocking forms of locomotion into one set, which then have to be unlocked one by one. The `Step`-column contains the numeric step within the branch. As an example, the step in the locomotion branch 0 would be unlocking wheels, while unlocking atmospheric thrusters, as a "higher" technology, would be step 2 and require the wheel technology (step 0) to have been researched beforehand.
 
 ## ID
 *Do not edit this column*
 * **Function:** This ID is generated from the `Tree`, `Branch` and `Step`-columns and is used internally within the spreadsheet to name definitions related to the technology.
 
 ## Display Name
-* **Function:** This column allows you to set the name of the technology. This name is used ingame as a template to name the technology within the Research Lab block and also to name the blueprint item containing that technology.
+* **Usage:** This column allows you to set the name of the technology. This name is used ingame as a template to name the technology within the Research Lab block and also to name the blueprint item containing that technology.
 
 ## Icon
-* **Function:** 
+* **Usage:** This column allows you to set a unique icon texture for your technology. This icon will then be displayed within the Research Lab block when selecting a technology to research. If this field is left empty, a `default` icon that is included in this mod will be used. If you wish to use your own icon, simply enter the name of your icon in this field, without the path or the file extension. Both will be automatically added to the reference. Once you have entered the icon name, place the icon in this folder within your mod: `Textures\GUI\Icons\` The final path saved to the XML will then result in: `Textures\GUI\Icons\[column content].dds` 
+
+## Research Prerequisites
+These columns allow you to specify what prerequisites need to be fulfilled in order for this technology to become available for research in the Research Lab block.
+
+### Require Blueprint
+* **Usage:** 
