@@ -1,8 +1,10 @@
 # Extendable Research System Addon Wiki
 
 ## How the mod works
---> Details here
+--> [Details here](https://github.com/enenra/ersa/wiki/How-the-mod-works)
 
-## How to Use the Spreadsheet
+## How to use the spreadsheet
+--> [Details here](https://github.com/enenra/ersa/wiki/How-the-mod-works)
 
-## How to Set Up Your Mod
+## How to set up your mod
+--> [Details here](https://github.com/enenra/ersa/wiki/How-the-mod-works)
