@@ -1,6 +1,7 @@
 # Extendable Research System Addon Wiki
 
-## How the Mod Works
+## How the mod works
+--> Details here
 
 ## How to Use the Spreadsheet
 
