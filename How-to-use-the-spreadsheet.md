@@ -28,7 +28,7 @@ Within the spreadsheet, as a rule, cells with a white background are intended to
     + [Technology](#technology-1)
     + [ID](#id-2)
   * [Warnings](#warnings)
-- [Mod_Items sheet](#mod-items-sheet)
+- [Mod_Items sheet](#mod_items-sheet)
   * [Cubeblocks.sbc](#cubeblockssbc)
     + [TypeId, SubtypeId](#typeid--subtypeid)
   * [Blueprints.sbc](#blueprintssbc)
