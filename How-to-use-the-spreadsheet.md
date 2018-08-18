@@ -129,7 +129,7 @@ In order for you to be able to also select modded blocks or blueprints (the reci
 The First column of the `Mod_Items`-sheet, `Mod Name`, is where the name of your mod is entered. Filling this field is required as it is needed to generate IDs.
 
 ## Mod Name
-Enter your mod's name into the first cell of this column.
+Enter your mod's name into the first cell below the header of this column.
 
 ## Cubeblocks.sbc
 
