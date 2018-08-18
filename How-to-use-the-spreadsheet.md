@@ -29,6 +29,7 @@ Within the spreadsheet, as a rule, cells with a white background are intended to
     + [ID](#id-2)
   * [Warnings](#warnings)
 - [Mod_Items sheet](#mod_items-sheet)
+  * [Mod Name](#mod-name)
   * [Cubeblocks.sbc](#cubeblockssbc)
     + [TypeId, SubtypeId](#typeid--subtypeid)
   * [Blueprints.sbc](#blueprintssbc)
@@ -126,6 +127,9 @@ These columns allow you to specify which blocks, blueprints (This is the interna
 In order for you to be able to also select modded blocks or blueprints (the recipe kind) within the `Research`-sheet, you will have to first extract the relevant information from the mod's `CubeBlocks.sbc` and `Blueprints.sbc`. That information has to be then listed in the `Mod_items`-sheet.
 
 The First column of the `Mod_Items`-sheet, `Mod Name`, is where the name of your mod is entered. Filling this field is required as it is needed to generate IDs.
+
+## Mod Name
+Enter your mod's name into the first cell of this column.
 
 ## Cubeblocks.sbc
 
