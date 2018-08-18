@@ -3,6 +3,8 @@ The spreadsheet is parted up into several sheets (tabs) you will see on the bott
 
 The `Research`-sheet is the one you will be doing the bulk of your work in. The `Mod_Items`-sheet allows you to list additional blocks and blueprints from any other mod, which then become available for selection on the `Research`-sheet. The `output_***`-sheets is where the XML code is output to. You will have to copy the XML code out of these sheets and then insert them into your mod's files. The `internal_***`-sheets are sheets which contain intermediate calculations used to generate the XML code.
 
+Within the spreadsheet, as a rule, cells with a white background are intended to be edited by the user, while cells with a light grey background contain formulas and thus should not be edited by the user.
+
 # The Research sheet
 The following will list all the columns and functionality on the `Research`-sheet and how to use them.
 
@@ -35,4 +37,33 @@ These columns allow you to specify what other technologies need to have been res
 *Restricted input: TRUE / FALSE*
 
 *Maximum entries: 10*
-* **Usage:** This column allows 
+* **Usage:** This column allows you to define that in order to research the technology, it is not only required to have researched the technology defined in the previous `Technology`-column, but the Research Lab block also requires (and consumes) the physical blueprint of the technology listed in the previous `Technology`-column in order to begin research.
+
+### ID
+*Do not edit this column*
+* **Function:** This column displays the ID of the technology selected as a prerequisite in the `Technology`-column and is used internally. It can also help differentiating between similarly-named technologies.
+
+## Research Lab
+*Restricted input: Research Lab block types*
+* **Usage:** This column allows you to define in which Research Lab block this technology should be researched. Its input is restricted to predefined Research Lab blocks and which blocks can be selected will be expanded if additional blocks are added to the mod.
+
+## Assembler Efficiency
+*Restricted input: Assembler efficiency modes*
+* **Usage:** The Research Lab block is implemented as an Assembler, as a result the world's Assembler efficiency affects the research speed as well. Set this to the world's Assembler efficiency to automatically adjust research times to compensate for that setting.
+
+## Research Time
+* **Usage:** Enter the amount of time that researching this technology should take. The metric is minutes: Entering `5` results in a research time of 5 minutes. Entering `5.5` results in a research time of 5 minutes and 30 seconds.
+
+## Unlocks
+
+### Block Type
+
+### Block
+
+### Blueprint
+
+### Technology
+
+### ID
+
+## Warnings
