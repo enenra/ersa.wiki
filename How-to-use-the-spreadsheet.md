@@ -9,7 +9,7 @@ Within the spreadsheet, as a rule, cells with a white background are intended to
 ***
 
 - [Copying the spreadsheet](#copying-the-spreadsheet)
-- [The Research sheet](#the-research-sheet)
+- [The Research sheet](#research-sheet)
   * [Group](#group)
   * [Tree, Branch, Step](#tree--branch--step)
   * [ID](#id)
@@ -41,7 +41,7 @@ In order to work with the spreadsheet you will have to have a Google Account as 
 2. Go to `File → Make a copy...` and copy the spreadsheet to your own Google Drive.
 3. The spreadsheet will open in a new window. You will now be able to edit it.
 
-# The Research sheet
+# Research sheet
 The following will list all the columns and functionality on the `Research`-sheet and how to use them.
 
 ## Group
