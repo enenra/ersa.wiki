@@ -28,7 +28,7 @@ Within the spreadsheet, as a rule, cells with a white background are intended to
     + [Technology](#technology-1)
     + [ID](#id-2)
   * [Warnings](#warnings)
-- [Adding a mod's items](#adding-a-mod-s-items)
+- [Mod_Items sheet](#mod-items-sheet)
   * [Cubeblocks.sbc](#cubeblockssbc)
     + [TypeId, SubtypeId](#typeid--subtypeid)
   * [Blueprints.sbc](#blueprintssbc)
@@ -122,8 +122,10 @@ These columns allow you to specify which blocks, blueprints (This is the interna
 *Do not edit this column*
 * **Function:** This column will display warnings (and color the entire sheet if an error is detected). Fix the error in order for the warning to automatically disappear. Be aware: Not all possible issues will result in warnings.
 
-# Adding a mod's items
+# Mod_Items sheet
 In order for you to be able to also select modded blocks or blueprints (the recipe kind) within the `Research`-sheet, you will have to first extract the relevant information from the mod's `CubeBlocks.sbc` and `Blueprints.sbc`. That information has to be then listed in the `Mod_items`-sheet.
+
+The First column of the `Mod_Items`-sheet, `Mod Name`, is where the name of your mod is entered. Filling this field is required as it is needed to generate IDs.
 
 ## Cubeblocks.sbc
 
@@ -134,7 +136,6 @@ Enter the `TypeId` of the `CubeBlocks.sbc` entry of the modded block into the fi
 
 ### SubtypeId
 Enter the `SubtypeId` of the modded blueprint into this column. No further information is required.
-
 
 # Exporting from the spreadsheet
 Exporting data from the spreadsheet is very simple but will require you to do manual copy & paste. You will find the entire output of the spreadsheet, divided by file, in the `output_***`-sheets of the spreadsheet.
