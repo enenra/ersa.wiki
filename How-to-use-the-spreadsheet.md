@@ -80,10 +80,12 @@ These columns allow you to specify what other technologies need to have been res
 * **Usage:** Enter the amount of time that researching this technology should take. The metric is minutes: Entering `5` results in a research time of 5 minutes. Entering `5.5` results in a research time of 5 minutes and 30 seconds.
 
 ## Unlocks
+These columns allow you to specify which blocks, blueprints (This is the internal blueprint that defines which items are turned into which other items within assemblers and refinery-type blocks. These are essentially recipes.) and technologies which are unlocked by researching this technology.
 
-### Block Type
+### Block Type, Block
+*Restricted input: Block types, Blocks*
 
-### Block
+* **Usage:** In order to correctly define blocks to be unlocked, two values have to be set per block: The `TypeId` (*block type*, the first column) and the `SubtypeId` (*block*, the second column). Select the correct combination according to the respective `CubeBlocks.sbc`definition in order to unlock that block with this technology.
 
 ### Blueprint
 
