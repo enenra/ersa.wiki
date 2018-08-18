@@ -7,6 +7,7 @@ Within the spreadsheet, as a rule, cells with a white background are intended to
 
 ***
 
+- [Copying the spreadsheet](#copying-the-spreadsheet)
 - [The Research sheet](#the-research-sheet)
   * [Group](#group)
   * [Tree, Branch, Step](#tree--branch--step)
@@ -30,6 +31,9 @@ Within the spreadsheet, as a rule, cells with a white background are intended to
 - [Exporting from the spreadsheet](#exporting-from-the-spreadsheet)
 
 ***
+
+# Copying the spreadsheet
+
 
 # The Research sheet
 The following will list all the columns and functionality on the `Research`-sheet and how to use them.
