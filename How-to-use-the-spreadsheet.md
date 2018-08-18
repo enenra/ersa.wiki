@@ -62,7 +62,7 @@ These columns allow you to specify what other technologies need to have been res
 *Restricted input: TRUE / FALSE*
 
 *Maximum entries: 10*
-* **Usage:** This column allows you to define that in order to research the technology, it is not only required to have researched the technology defined in the previous `Technology`-column, but the Research Lab block also requires (and consumes) the physical blueprint of the technology listed in the previous `Technology`-column in order to begin research.
+* **Usage:** This column allows you to define that in order to research the technology, it is not only required to have researched the technology defined in the preceding `Technology`-column, but the Research Lab block also requires (and consumes) the physical blueprint of the technology listed in the preceding `Technology`-column in order to begin research.
 
 ### ID
 *Do not edit this column*
@@ -85,12 +85,25 @@ These columns allow you to specify which blocks, blueprints (This is the interna
 ### Block Type, Block
 *Restricted input: Block types, Blocks*
 
-* **Usage:** In order to correctly define blocks to be unlocked, two values have to be set per block: The `TypeId` (*block type*, the first column) and the `SubtypeId` (*block*, the second column). Select the correct combination according to the respective `CubeBlocks.sbc`definition in order to unlock that block with this technology.
+*Maximum entries: 20*
+* **Usage:** In order to correctly define blocks to be unlocked, two values have to be set per block: The `TypeId` (*block type*, the first column) and the `SubtypeId` (*block*, the second column). Select the correct combination according to the respective `CubeBlocks.sbc`definition in order to unlock that block with this technology. Due to a limitation with the spreadsheet, you **cannot define more than 20 block entries** to be unlocked. If you have more, the spreadsheet will break.
 
 ### Blueprint
+* Restricted input: Blueprints*
+
+*Maximum entries: 10*
+* **Usage:** The blueprint (assembler / refinery-type block recipe) to unlock. Refer to `Blueprints.sbc` to find the correct blueprints but most of their names are fairly self-explanatory. Due to a limitation with the spreadsheet, you **cannot define more than 10 blueprints** to be unlocked. If you have more, the spreadsheet will break.
 
 ### Technology
+*Restricted input: Technologies*
+
+*Maximum entries: 10*
+* **Usage:** This column allows you to specify which other technologies are unlocked by researching this technology. **Input is restricted to technologies you have already created within the spreadsheet.** Due to a limitation with the spreadsheet, you **cannot define more than 10 blueprints** to be unlocked. If you have more, the spreadsheet will break.
 
 ### ID
+*Do not edit this column*
+* **Function:** This column displays the ID of the technology selected as an unlock in the preceding `Technology`-column and is used internally. It can also help differentiating between similarly-named technologies.
 
 ## Warnings
+*Do not edit this column*
+* **Function:** This column will display warnings (and color the entire sheet if an error is detected). Fix the error in order for the warning to automatically disappear. Be aware: Not all possible issues will result in warnings.
