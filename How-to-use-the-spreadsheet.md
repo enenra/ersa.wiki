@@ -1,4 +1,5 @@
 # Overview
+### 🠊 [ERSA Editor](https://docs.google.com/spreadsheets/d/1wIctqZnrgqTCpyfe5M50aWIwhdfxy3gE5FeeM7AmUZM/edit)
 The spreadsheet is parted up into several sheets (tabs) you will see on the bottom of the screen. These are color-coded for blue (edit these), green (copy from these) and dark grey (do not change anything here). 
 
 The `Research`-sheet is the one you will be doing the bulk of your work in. The `Mod_Items`-sheet allows you to list additional blocks and blueprints from any other mod, which then become available for selection on the `Research`-sheet. The `output_***`-sheets is where the XML code is output to. You will have to copy the XML code out of these sheets and then insert them into your mod's files. The `internal_***`-sheets are sheets which contain intermediate calculations used to generate the XML code.
@@ -33,7 +34,11 @@ Within the spreadsheet, as a rule, cells with a white background are intended to
 ***
 
 # Copying the spreadsheet
+In order to work with the spreadsheet you will have to have a Google Account as you will need to copy the spreadsheet to your own drive for editing. The option to download the spreadsheet as an XLS / XLSX is available but I cannot guarantee that the formulas will work in that format and **will not** be providing support for it.
 
+1. Open the spreadsheet in your browser: [ERSA Editor](https://docs.google.com/spreadsheets/d/1wIctqZnrgqTCpyfe5M50aWIwhdfxy3gE5FeeM7AmUZM/edit) (View only)
+2. Go to `File → Make a copy...` and copy the spreadsheet to your own Google Drive.
+3. The spreadsheet will open in a new window. You will now be able to edit it.
 
 # The Research sheet
 The following will list all the columns and functionality on the `Research`-sheet and how to use them.
