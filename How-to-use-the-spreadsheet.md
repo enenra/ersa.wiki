@@ -9,7 +9,7 @@ Within the spreadsheet, as a rule, cells with a white background are intended to
 ***
 
 - [Copying the spreadsheet](#copying-the-spreadsheet)
-- [The Research sheet](#research-sheet)
+- [Research sheet](#research-sheet)
   * [Group](#group)
   * [Tree, Branch, Step](#tree--branch--step)
   * [ID](#id)
@@ -23,13 +23,16 @@ Within the spreadsheet, as a rule, cells with a white background are intended to
   * [Assembler Efficiency](#assembler-efficiency)
   * [Research Time](#research-time)
   * [Unlocks](#unlocks)
-    + [Block Type](#block-type)
-    + [Block](#block)
+    + [Block Type, Block](#block-type--block)
     + [Blueprint](#blueprint)
     + [Technology](#technology-1)
     + [ID](#id-2)
   * [Warnings](#warnings)
-- [Adding a mod's items](#adding-a-mods-items)
+- [Adding a mod's items](#adding-a-mod-s-items)
+  * [Cubeblocks.sbc](#cubeblockssbc)
+    + [TypeId, SubtypeId](#typeid--subtypeid)
+  * [Blueprints.sbc](#blueprintssbc)
+    + [SubtypeId](#subtypeid)
 - [Exporting from the spreadsheet](#exporting-from-the-spreadsheet)
 
 ***
