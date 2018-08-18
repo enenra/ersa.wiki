@@ -120,6 +120,17 @@ These columns allow you to specify which blocks, blueprints (This is the interna
 * **Function:** This column will display warnings (and color the entire sheet if an error is detected). Fix the error in order for the warning to automatically disappear. Be aware: Not all possible issues will result in warnings.
 
 # Adding a mod's items
+In order for you to be able to also select modded blocks or blueprints (the recipe kind) within the `Research`-sheet, you will have to first extract the relevant information from the mod's `CubeBlocks.sbc` and `Blueprints.sbc`. That information has to be then listed in the `Mod_items`-sheet.
+
+## Cubeblocks.sbc
+
+### TypeId, SubtypeId
+Enter the `TypeId` of the `CubeBlocks.sbc` entry of the modded block into the first column. The second column holds the corresponding `SubtypeId` from the same `CubeBlocks.sbc` entry. Some entries will only have a `TypeId` and no `SubtypeId`. In that case you can simply leave the `SubtypeId`-column empty.
+
+## Blueprints.sbc
+
+### SubtypeId
+Enter the `SubtypeId` of the modded blueprint into this column. No further information is required.
 
 
 # Exporting from the spreadsheet
