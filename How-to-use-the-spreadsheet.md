@@ -25,7 +25,14 @@ The following will list all the columns and functionality on the `Research`-shee
 ## Research Prerequisites
 These columns allow you to specify what other technologies need to have been researched first in order for this technology to become available for research in the Research Lab block.
 
+### Technology
+*Restricted input: Technologies*
+
+*Maximum entries: 10*
+* **Usage:** This column allows you to specify which technologies have to be researched before researching this technology becomes an option. **Input is restricted to technologies you have already created within the spreadsheet.** Thus you would have to create technology A before you can set technology B to require technology A. The spreadsheet **cannot handle more than 10 prerequisite technologies** at the moment. This is a limitation with the spreadsheet design.
+
 ### Require Blueprint
 *Restricted input: TRUE / FALSE*
+
 *Maximum entries: 10*
-* **Usage:** This column is directly con
+* **Usage:** This column allows 
