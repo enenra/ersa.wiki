@@ -5,6 +5,27 @@ The `Research`-sheet is the one you will be doing the bulk of your work in. The 
 
 Within the spreadsheet, as a rule, cells with a white background are intended to be edited by the user, while cells with a light grey background contain formulas and thus should not be edited by the user.
 
+- [The Research sheet](#the-research-sheet)
+  * [Group](#group)
+  * [Tree, Branch, Step](#tree--branch--step)
+  * [ID](#id)
+  * [Display Name](#display-name)
+  * [Icon](#icon)
+  * [Research Prerequisites](#research-prerequisites)
+    + [Technology](#technology)
+    + [Require Blueprint](#require-blueprint)
+    + [ID](#id-1)
+  * [Research Lab](#research-lab)
+  * [Assembler Efficiency](#assembler-efficiency)
+  * [Research Time](#research-time)
+  * [Unlocks](#unlocks)
+    + [Block Type](#block-type)
+    + [Block](#block)
+    + [Blueprint](#blueprint)
+    + [Technology](#technology-1)
+    + [ID](#id-2)
+  * [Warnings](#warnings)
+
 # The Research sheet
 The following will list all the columns and functionality on the `Research`-sheet and how to use them.
 
