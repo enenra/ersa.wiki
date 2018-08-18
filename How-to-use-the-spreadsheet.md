@@ -107,3 +107,8 @@ These columns allow you to specify which blocks, blueprints (This is the interna
 ## Warnings
 *Do not edit this column*
 * **Function:** This column will display warnings (and color the entire sheet if an error is detected). Fix the error in order for the warning to automatically disappear. Be aware: Not all possible issues will result in warnings.
+
+# Exporting from the spreadsheet
+Exporting data from the spreadsheet is very simple but will require you to do manual copy & paste. You will find the entire output of the spreadsheet, divided by file, in the `output_***`-sheets of the spreadsheet.
+
+--> [How to set up your mod](How-to-set-up-your-mod)
