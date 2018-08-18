@@ -23,7 +23,9 @@ The following will list all the columns and functionality on the `Research`-shee
 * **Usage:** This column allows you to set a unique icon texture for your technology. This icon will then be displayed within the Research Lab block when selecting a technology to research. If this field is left empty, a `default` icon that is included in this mod will be used. If you wish to use your own icon, simply enter the name of your icon in this field, without the path or the file extension. Both will be automatically added to the reference. Once you have entered the icon name, place the icon in this folder within your mod: `Textures\GUI\Icons\` The final path saved to the XML will then result in: `Textures\GUI\Icons\[column content].dds` 
 
 ## Research Prerequisites
-These columns allow you to specify what prerequisites need to be fulfilled in order for this technology to become available for research in the Research Lab block.
+These columns allow you to specify what other technologies need to have been researched first in order for this technology to become available for research in the Research Lab block.
 
 ### Require Blueprint
-* **Usage:** 
+*Restricted input: TRUE / FALSE*
+*Maximum entries: 10*
+* **Usage:** This column is directly con
