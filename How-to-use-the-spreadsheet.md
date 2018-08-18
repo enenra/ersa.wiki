@@ -125,4 +125,4 @@ These columns allow you to specify which blocks, blueprints (This is the interna
 # Exporting from the spreadsheet
 Exporting data from the spreadsheet is very simple but will require you to do manual copy & paste. You will find the entire output of the spreadsheet, divided by file, in the `output_***`-sheets of the spreadsheet.
 
---> [How to set up your mod](How-to-set-up-your-mod)
+🠊 [How to set up your mod](How-to-set-up-your-mod)
