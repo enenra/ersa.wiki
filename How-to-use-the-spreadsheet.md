@@ -29,6 +29,7 @@ Within the spreadsheet, as a rule, cells with a white background are intended to
     + [Technology](#technology-1)
     + [ID](#id-2)
   * [Warnings](#warnings)
+- [Adding a mod's items](#exporting-from-the-spreadsheet)
 - [Exporting from the spreadsheet](#exporting-from-the-spreadsheet)
 
 ***
