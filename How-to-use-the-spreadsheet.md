@@ -79,6 +79,12 @@ These columns allow you to specify what other technologies need to have been res
 *Maximum entries: 10*
 * **Usage:** This column allows you to specify which technologies have to be researched before researching this technology becomes an option. **Input is restricted to technologies you have already created within the spreadsheet.** Thus you would have to create technology A before you can set technology B to require technology A. The spreadsheet **cannot handle more than 10 prerequisite technologies** at the moment. This is a limitation with the spreadsheet design.
 
+### Force Researched
+*Restricted input: TRUE / FALSE*
+
+*Maximum entries: 10*
+* **Usage:** This column allows you to specify whether you want to force players to have had researched the prerequisite technology themselves. By default this is `FALSE` as setting this to `TRUE` prevents players from sharing progress at all and also prevents players from using stolen research blueprints unless they already have researched all the prerequisite technologies.
+
 ### Require Blueprint
 *Restricted input: TRUE / FALSE*
 
