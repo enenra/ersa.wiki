@@ -22,7 +22,6 @@ Within the spreadsheet, as a rule, cells with a white background are intended to
     + [Require Blueprint](#require-blueprint)
     + [ID](#id-1)
   * [Research Lab](#research-lab)
-  * [Assembler Efficiency](#assembler-efficiency)
   * [Research Time](#research-time)
   * [Unlocks](#unlocks)
     + [Block Type, Block](#block-type--block)
@@ -32,6 +31,7 @@ Within the spreadsheet, as a rule, cells with a white background are intended to
   * [Warnings](#warnings)
 - [Customization sheet](#customization-sheet)
   * [Mod Name](#mod-name)
+  * [Assembler Efficiency](#assembler-efficiency)
   * [Cubeblocks.sbc](#cubeblockssbc)
     + [TypeId, SubtypeId](#typeid--subtypeid)
   * [Blueprints.sbc](#blueprintssbc)
@@ -98,11 +98,7 @@ These columns allow you to specify what other technologies need to have been res
 
 ## Research Lab
 *Restricted input: Research Lab block types*
-* **Usage:** This column allows you to define in which Research Lab block this technology should be researched. Its input is restricted to predefined Research Lab blocks and which blocks can be selected will be expanded if additional blocks are added to the mod.
-
-## Assembler Efficiency
-*Restricted input: Assembler efficiency modes*
-* **Usage:** The Research Lab block is implemented as an Assembler, as a result the world's Assembler efficiency affects the research speed as well. Set this to the world's Assembler efficiency to automatically adjust research times to compensate for that setting.
+* **Usage:** This column allows you to define in which Research Lab block this technology should be researched. Its input is restricted to predefined Research Lab blocks and which blocks can be selected will be expanded if additional research lab-type blocks are added to the mod.
 
 ## Research Time
 * **Usage:** Enter the amount of time that researching this technology should take. The metric is minutes: Entering `5` results in a research time of 5 minutes. Entering `5.5` results in a research time of 5 minutes and 30 seconds.
@@ -137,12 +133,15 @@ These columns allow you to specify which blocks, blueprints (This is the interna
 * **Function:** This column will display warnings (and color the entire sheet if an error is detected). Fix the error in order for the warning to automatically disappear. Be aware: Not all possible issues will result in warnings.
 
 # Customization sheet
-In order for you to be able to also select modded blocks or blueprints (the recipe kind) within the `Research`-sheet, you will have to first extract the relevant information from the mod's `CubeBlocks.sbc` and `Blueprints.sbc`. That information has to be then listed in the `Customization`-sheet.
-
-The First column of the `Customization`-sheet, `Mod Name`, is where the name of your mod is entered. Filling this field is required as it is needed to generate IDs.
+The first two columns of the `Customization`-sheet contain global settings for the entire spreadsheet: `Mod Name` and `Assembler Efficiency`. 
+In order for you to be able to also select modded blocks or blueprints (the recipe kind) within the `Research`-sheet, you will have to first extract the relevant information from the mod's `CubeBlocks.sbc` and `Blueprints.sbc`. That information has to be then listed in the following columns of the `Customization`-sheet.
 
 ## Mod Name
-Enter your mod's name into the first cell below the header of this column.
+Enter your mod's name into the cell `B4` next to the label `Mod Name`. This is **required** and will be used to prevent issues with multiple tech trees.
+
+## Assembler Efficiency
+*Restricted input: Assembler efficiency modes*
+* **Usage:** The Research Lab block is implemented as an Assembler, as a result the world's Assembler efficiency affects the research speed as well as the amount of research blueprints required to research the next item in the tree. Set this cell (`B5`) to the world's Assembler efficiency to automatically adjust research times and research blueprint prerequisites to compensate for that setting. If this is not set correctly, researching ingame will not work correctly.
 
 ## Cubeblocks.sbc
 
