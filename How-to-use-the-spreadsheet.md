@@ -2,7 +2,7 @@
 ### 🠊 [ERSA Editor](https://docs.google.com/spreadsheets/d/1wIctqZnrgqTCpyfe5M50aWIwhdfxy3gE5FeeM7AmUZM/edit) (DEVELOPMENT VERSION - WAIT FOR 1.0 TO START USING)
 The spreadsheet is parted up into several sheets (tabs) you will see on the bottom of the screen. These are color-coded for blue (edit these), green (copy from these) and dark grey (do not change anything here). 
 
-The `Research`-sheet is the one you will be doing the bulk of your work in. The `Mod_Items`-sheet allows you to list additional blocks and blueprints from any other mod, which then become available for selection on the `Research`-sheet. The `output_***`-sheets is where the XML code is output to. You will have to copy the XML code out of these sheets and then insert them into your mod's files. The `internal_***`-sheets are sheets which contain intermediate calculations used to generate the XML code.
+The `Research`-sheet is the one you will be doing the bulk of your work in. The `Customization`-sheet allows you to list additional blocks and blueprints from any other mod, which then become available for selection on the `Research`-sheet. The `output_***`-sheets is where the XML code is output to. You will have to copy the XML code out of these sheets and then insert them into your mod's files. The `internal_***`-sheets are sheets which contain intermediate calculations used to generate the XML code.
 
 Within the spreadsheet, as a rule, cells with a white background are intended to be edited by the user, while cells with a light grey background contain formulas and thus should not be edited by the user.
 
@@ -30,7 +30,7 @@ Within the spreadsheet, as a rule, cells with a white background are intended to
     + [Technology](#technology-1)
     + [ID](#id-2)
   * [Warnings](#warnings)
-- [Mod_Items sheet](#mod_items-sheet)
+- [Customization sheet](#Customization-sheet)
   * [Mod Name](#mod-name)
   * [Cubeblocks.sbc](#cubeblockssbc)
     + [TypeId, SubtypeId](#typeid--subtypeid)
@@ -136,10 +136,10 @@ These columns allow you to specify which blocks, blueprints (This is the interna
 *Do not edit this column*
 * **Function:** This column will display warnings (and color the entire sheet if an error is detected). Fix the error in order for the warning to automatically disappear. Be aware: Not all possible issues will result in warnings.
 
-# Mod_Items sheet
-In order for you to be able to also select modded blocks or blueprints (the recipe kind) within the `Research`-sheet, you will have to first extract the relevant information from the mod's `CubeBlocks.sbc` and `Blueprints.sbc`. That information has to be then listed in the `Mod_items`-sheet.
+# Customization sheet
+In order for you to be able to also select modded blocks or blueprints (the recipe kind) within the `Research`-sheet, you will have to first extract the relevant information from the mod's `CubeBlocks.sbc` and `Blueprints.sbc`. That information has to be then listed in the `Customization`-sheet.
 
-The First column of the `Mod_Items`-sheet, `Mod Name`, is where the name of your mod is entered. Filling this field is required as it is needed to generate IDs.
+The First column of the `Customization`-sheet, `Mod Name`, is where the name of your mod is entered. Filling this field is required as it is needed to generate IDs.
 
 ## Mod Name
 Enter your mod's name into the first cell below the header of this column.
