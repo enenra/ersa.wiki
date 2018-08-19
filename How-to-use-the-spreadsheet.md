@@ -153,6 +153,10 @@ Enter the `TypeId` of the `CubeBlocks.sbc` entry of the modded block into the fi
 ### SubtypeId
 Enter the `SubtypeId` of the modded blueprint into this column. No further information is required.
 
+# output_*** sheets
+
+# internal_*** sheets
+
 # Exporting from the spreadsheet
 Exporting data from the spreadsheet is very simple but will require you to do manual copy & paste. You will find the entire output of the spreadsheet, divided by file, in the `output_***`-sheets of the spreadsheet.
 
