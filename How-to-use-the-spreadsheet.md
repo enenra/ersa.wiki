@@ -18,6 +18,7 @@ Within the spreadsheet, as a rule, cells with a white background are intended to
   * [Icon](#icon)
   * [Research Prerequisites](#research-prerequisites)
     + [Technology](#technology)
+    + [Force Researched](#force-researched)
     + [Require Blueprint](#require-blueprint)
     + [ID](#id-1)
   * [Research Lab](#research-lab)
