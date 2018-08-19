@@ -14,6 +14,7 @@ Within the spreadsheet, as a rule, cells with a white background are intended to
   * [Tree, Branch, Step](#tree--branch--step)
   * [ID](#id)
   * [Display Name](#display-name)
+  * [Description](#description)
   * [Icon](#icon)
   * [Research Prerequisites](#research-prerequisites)
     + [Technology](#technology)
@@ -60,6 +61,9 @@ The following will list all the columns and functionality on the `Research`-shee
 
 ## Display Name
 * **Usage:** This column allows you to set the name of the technology. This name is used ingame as a template to name the technology within the Research Lab block and also to name the blueprint item containing that technology.
+
+## Description
+* **Usage:** This column allows you to set a description of the technology. The description will be displayed ingame in the information window of the technology as well as when a player unlocks the technology.
 
 ## Icon
 * **Usage:** This column allows you to set a unique icon texture for your technology. This icon will then be displayed within the Research Lab block when selecting a technology to research. If this field is left empty, a `default` icon that is included in this mod will be used. If you wish to use your own icon, simply enter the name of your icon in this field, without the path or the file extension. Both will be automatically added to the reference. Once you have entered the icon name, place the icon in this folder within your mod: `Textures\GUI\Icons\` The final path saved to the XML will then result in: `Textures\GUI\Icons\[column content].dds` 
