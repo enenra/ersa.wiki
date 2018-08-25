@@ -2,6 +2,10 @@
 
 ***
 
+- [Creating the necessary files](#creating-the-necessary-files)
+- [Filling the files](#filling-the-files)
+- [Notes](#notes)
+
 ***
 
 # Creating the necessary files
