@@ -13,6 +13,8 @@ This page goes into detail about the inner workings of the mod.
 
 # Solution
 
+## Limitations
+
 # Implementation
 
 ## Research Lab
