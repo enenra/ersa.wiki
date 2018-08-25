@@ -25,3 +25,6 @@
 6. If you wish to test your mod locally, copy the contents of `output_aux_research` into the `aux_research.xml`-file.
 
 If you wish to use custom icons for research items, you'll of course also have to include the icon textures in the `Textures\GUI\Icons\`-folder of your mod. 
+
+# Notes
+Don't forget that it's not possible to include the raw `aux_research.xml`-file in your workshop mod, as it would have to be placed within the player's savegames. As a result, in order to publish it as a mod you will have to include the prefab we created earlier with your mod, but not the `aux_research.xml`-file. However, should you be creating a scenario to be published on the workshop, you could place the `aux_research.xml`-file within it.
