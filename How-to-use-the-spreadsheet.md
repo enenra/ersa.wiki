@@ -36,6 +36,17 @@ Within the spreadsheet, as a rule, cells with a white background are intended to
     + [TypeId, SubtypeId](#typeid--subtypeid)
   * [Blueprints.sbc](#blueprintssbc)
     + [SubtypeId](#subtypeid)
+- [output_*** sheets](#output-----sheets)
+  * [output_aux_research](#output-aux-research)
+  * [output_prefab](#output-prefab)
+  * [output_blueprints](#output-blueprints)
+  * [output_blueprintclasses](#output-blueprintclasses)
+  * [output_components](#output-components)
+  * [output_entitycomponents](#output-entitycomponents)
+- [internal_*** sheets](#internal-----sheets)
+  * [internal_blueprints](#internal-blueprints)
+  * [internal_components](#internal-components)
+  * [internal_data](#internal-data)
 - [Exporting from the spreadsheet](#exporting-from-the-spreadsheet)
 
 ***
@@ -158,38 +169,50 @@ These contain the XML code output of the spreadsheet that you will then have to 
 
 ## output_aux_research
 *Do not edit this sheet, only copy from it.*
+
 This sheet contains the code that goes into the `aux_research.xml`-file. This is the code that is read by Equinox' Extendable Research System.
 
 ## output_prefab
 *Do not edit this sheet, only copy from it.*
+
 This sheet contains the code from the `output_aux_research`-sheet converted into a prefab. This is required because it is the only way you will be able to upload the tech tree information to the workshop and thus allow players to install it. 
 
 ## output_blueprints
 *Do not edit this sheet, only copy from it.*
+
 This sheet contains the code that goes into the `Blueprints.sbc`-file. This is needed to create the research items within the Research Lab block.
 
 ## output_blueprintclasses
 *Do not edit this sheet, only copy from it.*
+
 This sheet contains the code that goes into the `BlueprintClasses.sbc`-file. This is needed to assign the research items to the Research lab block.
 
 ## output_components
 *Do not edit this sheet, only copy from it.*
+
 This sheet contains the code that goes into the `Components.sbc`-file. It defines which research blueprint items are available in the game.
 
 ## output_entitycomponents
 *Do not edit this sheet, only copy from it.*
+
 This sheet contains the code that goes into the `EntityComponents.sbc`-file. It restricts which blocks research blueprints can be stored in.
 
 # internal_*** sheets
 These contain internal calculations and intermittent values that are used in the `output_***`-sheets to calculate the final values. You should not change anything within these files. 
 
 ## internal_blueprints
+*Do not edit this sheet.*
+
 This sheet is used to transform the blueprint-related inputs from the `Research`-sheet into a more coherent list, which is then further transformed elsewhere in the sheet.
 
 ## internal_components
+*Do not edit this sheet.*
+
 This sheet is used to transform the component-related inputs from the `Research`-sheet into a more coherent list, which is then further transformed elsewhere in the sheet.
 
 ## internal_data
+*Do not edit this sheet.*
+
 This sheet contains data relevant to either the spreadsheet itself or pertaining to the vanilla game to allow the `Research`-sheet to display block and blueprint information.
 
 # Exporting from the spreadsheet
