@@ -4,7 +4,7 @@
 
 ***
 
-# How to create the necessary files
+# Creating the necessary files
 **First off, create the files to be filled.**
 1. Create a file named `Blueprints.sbc` in the `Data\`-folder of your mod.
 2. Create a file named `BlueprintClasses.sbc` in the `Data\`-folder of your mod.
@@ -15,7 +15,7 @@
 
 ![](https://i.imgur.com/rEx6mnb.png)
 
-
+# Filling the files
 **Second, fill the files.**
 1. Within the spreadsheet, copy the contents of `output_blueprints` into the `Blueprints.sbc`-file.
 2. Copy the contents of `output_blueprintclasses` into the `BlueprintClasses.sbc`-file.
@@ -24,9 +24,4 @@
 5. Copy the contents of `output_prefab` into the `EqResearch_[YOURMODNAME].sbc`-file.
 6. If you wish to test your mod locally, copy the contents of `output_aux_research` into the `aux_research.xml`-file.
 
-# How to test your mod
-
-# How to publish your mod
-
-## Converting aux_research for publishing
-
+If you wish to use custom icons for research items, you'll of course also have to include the icon textures in the `Textures\GUI\Icons\`-folder of your mod. 
