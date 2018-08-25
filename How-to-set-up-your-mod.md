@@ -13,7 +13,7 @@
 5. Create a file named `EqResearch_[YOURMODNAME].sbc` in the `Data\Prefabs\`-folder of your mod. For consistency, ensure `[YOURMODNAME]` is the same as the one you use for the [Mod Name](How-to-use-the-spreadsheet#mod-name) in the `Customization`-sheet of the spreadsheet.
 6. (This is needed for testing) Create a file named `aux_research.xml`. This file needs to be moved within the folder of the savegame you use for testing. The saves are found in your AppData → Space Engineers folder. Within the folder of a specific save, navigate into the `Storage`-folder and create another folder named `1227335743.sbm_ResearchCore`. Place the `aux_research.xml`-file within that folder:
 
-![test](https://i.imgur.com/KdtaajP.png)
+![](https://i.imgur.com/rEx6mnb.png)
 
 
 **Second, fill the files.**
