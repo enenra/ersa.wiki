@@ -5,7 +5,7 @@
 ***
 
 # How to create the necessary files
-First off, create the files to be filled.
+**First off, create the files to be filled.**
 1. Create a file named `Blueprints.sbc` in the `Data\`-folder of your mod.
 2. Create a file named `BlueprintClasses.sbc` in the `Data\`-folder of your mod.
 3. Create a file named `Components.sbc` in the `Data\`-folder of your mod.
@@ -15,7 +15,8 @@ First off, create the files to be filled.
 
 ![](https://i.imgur.com/KdtaajP.png)
 
-Second, fill the files.
+
+**Second, fill the files.**
 1. Within the spreadsheet, copy the contents of `output_blueprints` into the `Blueprints.sbc`-file.
 2. Copy the contents of `output_blueprintclasses` into the `BlueprintClasses.sbc`-file.
 3. Copy the contents of `output_components` into the `Components.sbc`-file.
