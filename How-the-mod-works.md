@@ -2,9 +2,16 @@
 This page goes into detail about the inner workings of the mod.
 
 ***
-
-
-
+- [Why this mod?](#why-this-mod-)
+  * [Limitations of the Extendable Research System](#limitations-of-the-extendable-research-system)
+- [Solution](#solution)
+  * [Limitations](#limitations)
+- [Implementation](#implementation)
+  * [Research Lab](#research-lab)
+  * [Research Material](#research-material)
+  * [Research Blueprints](#research-blueprints)
+  * [Data Storage](#data-storage)
+  * [Spreadsheet](#spreadsheet)
 ***
 
 # Why this mod?
