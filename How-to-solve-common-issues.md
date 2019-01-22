@@ -13,6 +13,11 @@ This section briefly explains some common issues and their solutions.
 | **ERROR_2** 	| Research Unlock Error       	| There is an issue with the reference to the unlocked technology. This usually happens because the ID of the technology to be unlocked was changed after it had already been assigned to this technology. 	|
 | **ERROR_3** 	| Self-Reference Error        	| Either this technology is assigned to require itself as a prerequisite or to unlock itself. 	|
 | **ERROR_4** 	| Amount exceeds capacity     	| The amount of Research Material required exceeds the storage capacity of the Research Lab. 	|
+| **ERROR_4** 	| Amount exceeds capacity     	| The amount of Research Material required exceeds the storage capacity of the Research Lab. 	|
+| **ERROR_5** 	|   Prerequisites exceeded   	|  The amount of prerequisites for this technology exceeds the maximum of 10. This is a limitation with the design of the spreadsheet.	|
+| **ERROR_6A** 	|   Block unlocks exceeded   	|  The amount of block unlocks for this technology exceeds the maximum of 20. This is a limitation with the design of the spreadsheet.	|
+| **ERROR_6B** 	|   Blueprint unlocks exceeded   	| The amount of blueprint unlocks for this technology exceeds the maximum of 10. This is a limitation with the design of the spreadsheet. 	|
+| **ERROR_6C** 	|   Technology unlocks exceeded  	|  The amount of technology unlocks for this technology exceeds the maximum of 10. This is a limitation with the design of the spreadsheet.	|
 
 # Ingame issues
 
