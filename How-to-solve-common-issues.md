@@ -15,3 +15,6 @@ This section briefly explains some common issues and their solutions.
 | **ERROR_4** 	| Amount exceeds capacity     	| The amount of Research Material required exceeds the storage capacity of the Research Lab. 	|
 
 # Ingame issues
+
+* **A block that I set to be unlocked via a technology is available from the start:**  
+A possible cause for this is that you selected the wrong `TypeId`-`SubtypeId` combination. Check and ensure it is indeed correct.
