@@ -3,8 +3,10 @@ This page will explain in detail how to get from a filled spreadsheet to a mod i
 
 ***
 
+- [Overview](#overview)
 - [Creating the necessary files](#creating-the-necessary-files)
 - [Filling the files](#filling-the-files)
+- [Complementary Files](#complementary-files)
 - [Notes](#notes)
 
 ***
@@ -30,6 +32,15 @@ This page will explain in detail how to get from a filled spreadsheet to a mod i
 6. If you wish to test your mod locally, copy the contents of `output_aux_research` into the `aux_research.xml`-file.
 
 If you wish to use custom icons for research items, you'll of course also have to include the icon textures in the `Textures\GUI\Icons\`-folder of your mod. 
+
+# Complementary Files
+There are a number of additional files that you'll need to include in your mod.
+1. Create the folder `Models\Components` within your mod folder.
+2. Copy the files [here](https://github.com/enenra/ersa/tree/master/example%20tech%20tree/Models/Components) into the `Models\Components`-folder.
+3. Create the folder `Textures\GUI\Icons\component` within your mod folder.
+4. Copy the files [here](https://github.com/enenra/ersa/tree/master/example%20tech%20tree/Textures/GUI/Icons/component) into the `Textures\GUI\Icons\component`-folder.
+
+**Optional:** If you intend to use any of the provided research icons, copy all icons from [here](https://github.com/enenra/ersa/tree/master/example%20tech%20tree/Textures/GUI/Icons) into your `Textures\GUI\Icons`-folder.
 
 # Notes
 Don't forget that it's not possible to include the raw `aux_research.xml`-file in your workshop mod, as it would have to be placed within the player's savegames. As a result, in order to publish it as a mod you will have to include the prefab we created earlier with your mod, but not the `aux_research.xml`-file. However, should you be creating a scenario to be published on the workshop, you could place the `aux_research.xml`-file within it.
