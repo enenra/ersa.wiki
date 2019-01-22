@@ -7,10 +7,10 @@ The `Research`-sheet is the one you will be doing the bulk of your work in. The 
 Within the spreadsheet, as a rule, cells with a white background are intended to be edited by the user, while cells with a light grey background contain formulas and thus should not be edited by the user.
 
 ***
-
 - [Copying the spreadsheet](#copying-the-spreadsheet)
 - [Research sheet](#research-sheet)
   * [Group](#group)
+  * [Marker](#marker)
   * [Tree, Branch, Step](#tree--branch--step)
   * [ID](#id)
   * [Display Name](#display-name)
@@ -23,6 +23,9 @@ Within the spreadsheet, as a rule, cells with a white background are intended to
     + [ID](#id-1)
   * [Research Lab](#research-lab)
   * [Research Time](#research-time)
+  * [Research Material](#research-material)
+    + [Type](#type)
+    + [Amount](#amount)
   * [Unlocks](#unlocks)
     + [Block Type, Block](#block-type--block)
     + [Blueprint](#blueprint)
@@ -64,6 +67,10 @@ The following will list all the columns and functionality on the `Research`-shee
 ## Group
 * **Usage:** This is a column you should feel free to merge cells in and color however you want. It allows to visually group technologies together. This does not influence or change anything beyond this sheet. The column exists purely to allow you to keep a better overview over your data.
 
+## Marker
+*Do not edit this column*
+* **Function:** This column contains markers, defining a row as part of another entry or as its own entry. `O` marks the first row of a technology. `X` marks a row as belonging to an above technology.
+
 ## Tree, Branch, Step
 * **Usage:** The content of these columns are used to generate the technology item ID in the following column. It is recommended to use an unique identifier for the `Tree`-column, which stays the same for every item in your mod. This will allow you to easily tell your technologies apart from those in another mod, should another be installed. It is recommended to use the `Branch`-column to define sets of technologies which are connected - for example grouping all technologies involving unlocking forms of locomotion into one set, which then have to be unlocked one by one. The `Step`-column contains the numeric step within the branch. As an example, the step in the locomotion branch 0 would be unlocking wheels, while unlocking atmospheric thrusters, as a "higher" technology, would be step 2 and require the wheel technology (step 0) to have been researched beforehand.
 
@@ -78,9 +85,9 @@ The following will list all the columns and functionality on the `Research`-shee
 * **Usage:** This column allows you to set a description of the technology. The description will be displayed ingame in the information window of the technology as well as when a player unlocks the technology.
 
 ## Icon
-* **Usage:** This column allows you to set a unique icon texture for your technology. This icon will then be displayed within the Research Lab block when selecting a technology to research. If this field is left empty, a `default` icon that is included in this mod will be used. If you wish to use your own icon, simply enter the name of your icon in this field, without the path or the file extension. Both will be automatically added to the reference. Once you have entered the icon name, place the icon in this folder within your mod: `Textures\GUI\Icons\` The final path saved to the XML will then result in: `Textures\GUI\Icons\[column content].dds`
+* **Usage:** This column allows you to set a unique icon texture for your technology. This icon will then be displayed within the Research Lab block when selecting a technology to research. If this field is left empty, a `default` icon will be used. If you wish to use your own icon, simply enter the name of your icon in this field, without the path or the file extension. Both will be automatically added to the reference. Once you have entered the icon name, place the icon in this folder within your mod: `Textures\GUI\Icons\` The final path saved to the XML will then result in: `Textures\GUI\Icons\[column content].dds`
 
-There are a number of general-purpose icons included in the mod, which you can use to add some basic differentiation for your technologies without having to make your own. The available icons can be found [here](https://github.com/enenra/ersa/tree/master/Textures/GUI/Icons).
+There are a number of general-purpose icons available in the `example tech tree`, which you can use to add some basic differentiation for your technologies without having to make your own. The available icons can be found [here](https://github.com/enenra/ersa/tree/master/example%20tech%20tree/Textures/GUI/Icons).
 
 ## Research Prerequisites
 These columns allow you to specify what other technologies need to have been researched first in order for this technology to become available for research in the Research Lab block.
@@ -95,7 +102,7 @@ These columns allow you to specify what other technologies need to have been res
 *Restricted input: TRUE / FALSE*
 
 *Maximum entries: 10*
-* **Usage:** This column allows you to specify whether you want to force players to have had researched the prerequisite technology themselves. By default this is `FALSE` as setting this to `TRUE` prevents players from sharing progress at all and also prevents players from using stolen research blueprints unless they already have researched all the prerequisite technologies.
+* **Usage:** This column allows you to specify whether you want to force players to have had researched the prerequisite technology already. By default this is `FALSE` as setting this to `TRUE` prevents players from sharing progress at all and also prevents players from using stolen research blueprints, unless they already have researched all the prerequisite technologies.
 
 ### Require Blueprint
 *Restricted input: TRUE / FALSE*
@@ -109,10 +116,21 @@ These columns allow you to specify what other technologies need to have been res
 
 ## Research Lab
 *Restricted input: Research Lab block types*
-* **Usage:** This column allows you to define in which Research Lab block this technology should be researched. Its input is restricted to predefined Research Lab blocks and which blocks can be selected will be expanded if additional research lab-type blocks are added to the mod.
+* **Usage:** This column allows you to define in which Research Lab block this technology should be researched. Its input is restricted to predefined Research Lab blocks and the blocks that can be selected will be expanded if additional research lab-type blocks are added to the mod.
 
 ## Research Time
 * **Usage:** Enter the amount of time that researching this technology should take. The metric is minutes: Entering `5` results in a research time of 5 minutes. Entering `5.5` results in a research time of 5 minutes and 30 seconds.
+
+## Research Material
+These columns allow you to define which Research Materials and how much are consumed by the Research Lab in order to research this technology.
+
+### Type
+*Restricted input: Research Materials*
+* **Usage:** In order to research a technology, Research Material is needed. There are different tiers of Research Material, separated by the type of ingots used to produce them. In this column, you can select the type of Research Material from a list.
+
+### Amount
+*Restricted input: Not over 40*
+* **Usage:** This column allows you to define how much of the selected Research Material is required in order to research a technology. Note that because the Research Lab inventory capacity is fairly limited, there is not enough space for more than around 40 Research Material components, hence making a technology impossible to research.
 
 ## Unlocks
 These columns allow you to specify which blocks, blueprints (This is the internal blueprint that defines which items are turned into which other items within assemblers and refinery-type blocks. These are essentially recipes.) and technologies which are unlocked by researching this technology.
