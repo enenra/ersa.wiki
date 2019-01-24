@@ -23,3 +23,6 @@ This section briefly explains some common issues and their solutions.
 
 * **A block that I set to be unlocked via a technology is available from the start:**  
 A possible cause for this is that you selected the wrong `TypeId`-`SubtypeId` combination. Check and ensure it is indeed correct.
+
+* **Unlocking small grid and large grid versions of the same block doesn't work:**  
+Unfortunately that is a limitation in the SE G-menu setup. Oftentimes, large and small grid versions of a block are "paired" in the G-menu and as a result, only once both are unlocked will the block show up in the menu. This is related to the value `BlockPairName` in the `CubeBlock.sbc`. A similar issue appears with block variants, such as they exist with wheels.
