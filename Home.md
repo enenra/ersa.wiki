@@ -6,7 +6,7 @@ An extensive description of the inner workings of the mod.
 ## How to use the spreadsheet
 🠊 [Details here](How-to-use-the-spreadsheet)
 
-Manual for working with the spreadsheet to create your own mod.
+Manual for working with the spreadsheet to create your own tech tree.
 
 ## How to set up your mod
 🠊 [Details here](How-to-set-up-your-mod)
