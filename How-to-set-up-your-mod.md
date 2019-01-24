@@ -44,4 +44,5 @@ There are a number of additional files that you'll need to include in your mod.
 
 # Notes
 ~Don't forget that it's not possible to include the raw `aux_research.xml`-file in your workshop mod, as it would have to be placed within the player's savegames. As a result, in order to publish it as a mod you will have to include the prefab we created earlier with your mod, but not the `aux_research.xml`-file. However, should you be creating a scenario to be published on the workshop, you could place the `aux_research.xml`-file within it.~
+
 **There is currently an issue with the prefab loading within ERS that is unlikely to be fixed soon. As a result, you will have to publish your aux_research and ask users to copy it into their savegame folder. Feel free to refer to them to the instructions on the [ERSA Vanilla Steam Page](https://steamcommunity.com/sharedfiles/filedetails/?id=1632058607).**
