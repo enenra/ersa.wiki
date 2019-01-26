@@ -57,7 +57,7 @@ Within the spreadsheet, as a rule, cells with a white background are intended to
 # Copying the spreadsheet
 In order to work with the spreadsheet you will have to have a Google Account as you will need to copy the spreadsheet to your own drive for editing. The option to download the spreadsheet as an XLS / XLSX is available but I cannot guarantee that the formulas will work in that format and **will not** be providing support for it.
 
-1. Open the spreadsheet in your browser: [ERSA Editor](https://docs.google.com/spreadsheets/d/1wIctqZnrgqTCpyfe5M50aWIwhdfxy3gE5FeeM7AmUZM/edit) (View only)
+1. Open the spreadsheet in your browser: [ERSA Editor](https://docs.google.com/spreadsheets/d/1-tUQyizY8Rhp9GslGgpWbjQ6SKNS5A4xd_wTp4a_jmE/edit) (View only)
 2. Go to `File → Make a copy...` and copy the spreadsheet to your own Google Drive.
 3. The spreadsheet will open in a new window. You will now be able to edit it.
 
